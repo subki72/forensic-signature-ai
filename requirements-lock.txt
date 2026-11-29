@@ -6,6 +6,6 @@ pydantic==2.10.4
 pydantic-settings==2.7.1
 slowapi==0.1.9
 opencv-python-headless==4.10.0.84
-numpy==1.26.4
+numpy==2.5.5
 torch==2.5.1
 torchvision==0.20.1
